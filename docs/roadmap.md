@@ -33,7 +33,7 @@ Nothing here has a date.
 | Dark colours by force (`forceDarkAllowed`) | `core/src/fw/view.rs` |
 | "Always" in the question which app opens something | `java/tinydroid/Atm.java` |
 | `window.opener` in a WebView, and input inside frames from other sites | `java/tinydroid/WebPage.java`, `host/src/web.rs` |
-| A window on Linux, instead of a page in the browser | `host/src/unix/` |
+| Input methods (Chinese, Japanese, Korean) in the window on Linux, and pictures of games that go from the graphics card straight into it | `host/src/unix/window.rs` |
 | A system image that is built from the sources of AOSP ([why](building.md#licences)) | `tools/mkimage.py` |
 
 ## Wrong, and not understood yet
@@ -59,7 +59,7 @@ In 25 modules of the CTS that need no hardware, 9,081 of about 9,735 tests passe
 
 ## What will not come
 
-Google's services or something in their place, several devices on one computer, automation of released apps, root, and disguises. [usage.md](usage.md#what-tinydroid-does-not-do-and-why) says why.
+Google's services or something in their place, several devices on one computer, devices in virtual machines or containers, automation of released apps, root, and disguises. [usage.md](usage.md#what-tinydroid-does-not-do-and-why) says why.
 
 ## Reading
 
